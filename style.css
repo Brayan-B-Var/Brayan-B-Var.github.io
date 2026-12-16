@@ -7,7 +7,7 @@
 :root {
   --bg: #06070C;                 /* midnight black */
   --surface: #0D1019;
-  --text: #FFFFFF;               /* frost white */               /* frost white */
+  --text: #050505;               /* frost white */               /* frost white */
   --muted: #BFCAD6;
   --rule: rgba(234, 241, 248, .12);
   --rule-strong: rgba(234, 241, 248, .26);
