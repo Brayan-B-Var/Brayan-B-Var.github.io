@@ -7,8 +7,8 @@
 :root {
   --bg: #06070C;                 /* midnight black */
   --surface: #0D1019;
-  --text: #F2F5F9;               /* frost white */               /* frost white */
-  --muted: #AAB3C1;
+  --text: #FFFFFF;               /* frost white */               /* frost white */
+  --muted: #BFCAD6;
   --rule: rgba(234, 241, 248, .12);
   --rule-strong: rgba(234, 241, 248, .26);
   --accent: #E0F2E5;            /* frost white, the only accent */             /* neon lime, the only accent */
