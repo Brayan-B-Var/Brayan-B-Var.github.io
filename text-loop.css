@@ -1,0 +1,13 @@
+/* TextLoop (React Bits JS-CSS styles) */
+.text-loop {
+  position: relative;
+  width: 100vw;
+  max-width: 100vw;
+  margin: clamp(0.5rem, 2vh, 1.5rem) calc(50% - 50vw) clamp(1.5rem, 4vh, 3rem);
+  overflow: hidden;
+  grid-column: 1 / -1;
+  grid-row: 1;
+}
+.text-loop-svg { display: block; width: 100%; height: auto; }
+.text-loop-text { user-select: none; }
+.text-loop-measure { visibility: hidden; pointer-events: none; }
