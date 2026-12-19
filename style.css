@@ -609,7 +609,7 @@ html.has-cursor, html.has-cursor * { cursor: none !important; }
 /* Floating shapes: slow, continuous drift (animated in script.js) */
 .floaters { position: absolute; inset: 0; pointer-events: none; }
 .fl { position: absolute; display: block; will-change: transform; }
-.fl-ring   { width: 64px; height: 64px; left: 55%; top: 14%; border: 1px solid rgba(224, 242, 229, .6); border-radius: 50%; }
+/*.fl-ring   { width: 64px; height: 64px; left: 55%; top: 14%; border: 1px solid rgba(224, 242, 229, .6); border-radius: 50%; }*/
 .fl-square { width: 30px; height: 30px; left: 48%; bottom: 24%; border: 1px solid var(--rule-strong); transform: rotate(18deg); }
 .fl-dot    { width: 10px; height: 10px; left: 61%; top: 62%; background: var(--accent); border-radius: 50%; opacity: .8; }
 .fl-cross  { width: 22px; height: 22px; left: 40%; top: 7%; }
